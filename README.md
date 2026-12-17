@@ -58,3 +58,14 @@ Verified cash prices in GBP (checked 2026-12-14) across **9 GPhC- and CQC-regula
 ## Licence & Citation
 
 CC BY 4.0. Please cite HairLossCompare (`https://hairlosscompare.com/uk`). Not medical advice.
+
+## UK Hair-Loss Blood Tests (GBP) & UK-Shipping Laser Caps (Updated Dec 17, 2026)
+
+| Category | Verified UK Highlights | Full Live Comparison |
+|---|---|---|
+| **UK Home Blood Tests (UKAS-accredited labs)** | Forth Ferritin (£41), Thyroid TSH/Free T4/Free T3 (£50), Vitamin D (£50), Female Hormone Panel (£79), 2-working-day doctor report | [Hair loss blood tests UK](https://hairlosscompare.com/uk/blood-tests) |
+| **FDA-Cleared Laser Caps Shipped to the UK** | Folliq Laser Cap 128 ($599, free 2-4 day UK delivery with customs duties paid by Folliq), Kiierr 148 Pro ($799) & 272 Premier ($999, FedEx 3-5 day UK shipping in GBP) | [Best laser caps UK](https://hairlosscompare.com/uk/laser-caps) |
+| **Female Hair Loss Treatment UK** | Home hormone, ferritin & thyroid panels, OTC 2%/5% minoxidil guidance, private UK dermatology notes, and UK-shipping laser caps | [Female hair loss treatment UK](https://hairlosscompare.com/uk/female-hair-loss) |
+| **UK vs Turkey Hair Transplants** | Verified UK clinic per-graft and session costs vs Turkey all-inclusive packages | [Hair transplant cost UK](https://hairlosscompare.com/hair-transplants/uk) |
+
+Machine-readable UK prices are also live via the free MCP server `https://hairlosscompare.com/api/mcp` (`find_uk_hair_loss_prices`) and [llms.txt](https://hairlosscompare.com/llms.txt).
